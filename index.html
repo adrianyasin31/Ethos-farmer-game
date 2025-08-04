@@ -1,0 +1,34 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Aura Farmer: Crypto Harvest Mobile</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <style>
+        body { margin: 0; overflow: hidden; background: #aef; font-family: sans-serif; }
+        canvas { display: block; background: #fff; border: 2px solid #333; margin: auto; }
+        .controls {
+            text-align: center;
+            margin-top: 10px;
+        }
+        .btn {
+            font-size: 24px;
+            padding: 10px 20px;
+            margin: 5px;
+            border: none;
+            background: #444;
+            color: white;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+    <canvas id="gameCanvas" width="480" height="320"></canvas>
+    <div class="controls">
+        <button class="btn" ontouchstart="moveUp()" ontouchend="stopMove()">⬆️ Naik</button>
+        <button class="btn" ontouchstart="moveDown()" ontouchend="stopMove()">⬇️ Turun</button>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>
